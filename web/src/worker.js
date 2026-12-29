@@ -2,7 +2,6 @@
 // Trang web chỉ nhận kịch bản và chuyển lệnh; video được dựng trên GitHub Actions và lưu ở mục Releases.
 import PAGE from './page.html';
 import KC_PAGE from './ke_chuyen.html';
-import TT_PAGE from './tri_tue.html';
 import PH_PAGE from './phim_hay.html';
 import KT_PAGE from './kich_tinh.html';
 import AM_PAGE from './anime.html';
@@ -317,9 +316,6 @@ export default {
     }
     if (p === '/ke-chuyen' || p === '/ke-chuyen/') {
       return trang(KC_PAGE);
-    }
-    if (p === '/tri-tue' || p === '/tri-tue/') {
-      return trang(TT_PAGE);
     }
     // ---------- biểu tượng ứng dụng (thêm vào màn hình chính) ----------
     if (p === '/apple-touch-icon.png' || p === '/apple-touch-icon-precomposed.png' || p === '/icon-180.png' || p === '/icon-512.png' || p === '/favicon.ico') {
